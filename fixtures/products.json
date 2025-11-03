@@ -1,0 +1,66 @@
+[
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "name": "UltraTech Cement OPC 53 Grade",
+      "category": "cement",
+      "brand": 1,
+      "price": "385.00",
+      "unit": "per bag (50kg)",
+      "rating": "4.8",
+      "reviews": 1247,
+      "in_stock": true,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1639633901978-772ceb0b1a4a"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "name": "TMT Steel Bars Fe 500D",
+      "category": "steel",
+      "brand": 3,
+      "price": "58500.00",
+      "unit": "per ton",
+      "rating": "4.7",
+      "reviews": 892,
+      "in_stock": true,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1658681906631-f0a96e2d199b"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "name": "Asian Paints Royale Emulsion",
+      "category": "paints",
+      "brand": 5,
+      "price": "4850.00",
+      "unit": "per 20L",
+      "rating": "4.9",
+      "reviews": 2156,
+      "in_stock": true,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1602740027538-35973ec88b9e"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "name": "Kajaria Vitrified Floor Tiles",
+      "category": "tiles",
+      "brand": 6,
+      "price": "485.00",
+      "unit": "per sq.ft",
+      "rating": "4.6",
+      "reviews": 743,
+      "in_stock": true,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1604589977707-d161da2edb0f"
+    }
+  }
+]

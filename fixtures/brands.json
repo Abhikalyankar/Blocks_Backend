@@ -1,0 +1,44 @@
+[
+  {
+    "model": "catalog.brand",
+    "pk": 1,
+    "fields": {
+      "name": "UltraTech"
+    }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 2,
+    "fields": {
+      "name": "ACC"
+    }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 3,
+    "fields": {
+      "name": "Ambuja"
+    }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 4,
+    "fields": {
+      "name": "Birla"
+    }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 5,
+    "fields": {
+      "name": "Asian Paints"
+    }
+  },
+  {
+    "model": "catalog.brand",
+    "pk": 6,
+    "fields": {
+      "name": "Kajaria"
+    }
+  }
+]

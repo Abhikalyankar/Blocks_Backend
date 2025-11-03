@@ -1,0 +1,26 @@
+[
+  {
+    "model": "testimonials.testimonial",
+    "pk": 1,
+    "fields": {
+      "name": "Rajesh Kumar",
+      "role": "General Contractor",
+      "company": "Kumar Constructions",
+      "rating": 5,
+      "text": "BuildBazaar has transformed how we source materials. The quality is consistent, prices are competitive, and delivery is always on time.",
+      "avatar": "RK"
+    }
+  },
+  {
+    "model": "testimonials.testimonial",
+    "pk": 2,
+    "fields": {
+      "name": "Priya Sharma",
+      "role": "Architect",
+      "company": "Sharma Design Studio",
+      "rating": 5,
+      "text": "Finding verified contractors was always a challenge until I discovered BuildBazaar. The platform is incredibly professional and the service providers are top-notch.",
+      "avatar": "PS"
+    }
+  }
+]

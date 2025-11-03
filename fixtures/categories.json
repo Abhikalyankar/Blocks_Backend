@@ -1,0 +1,101 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": "cement",
+    "fields": {
+      "name": "Cement & Concrete",
+      "description": "Premium cement",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "steel",
+    "fields": {
+      "name": "Steel & Metal",
+      "description": "Steel and metal",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "paints",
+    "fields": {
+      "name": "Paints & Coatings",
+      "description": "Paints",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "tiles",
+    "fields": {
+      "name": "Tiles & Flooring",
+      "description": "Tiles",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "electrical",
+    "fields": {
+      "name": "Electrical",
+      "description": "Electrical",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "plumbing",
+    "fields": {
+      "name": "Plumbing",
+      "description": "Plumbing",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "tools",
+    "fields": {
+      "name": "Tools & Hardware",
+      "description": "Tools",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "blocks",
+    "fields": {
+      "name": "Bricks & Blocks",
+      "description": "Blocks",
+      "is_service": false
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "architecture",
+    "fields": {
+      "name": "Architecture",
+      "description": "Architectural services",
+      "is_service": true
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "interior",
+    "fields": {
+      "name": "Interior Design",
+      "description": "Interior services",
+      "is_service": true
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "renovation",
+    "fields": {
+      "name": "Renovation",
+      "description": "Renovation services",
+      "is_service": true
+    }
+  }
+]

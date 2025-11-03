@@ -1,0 +1,59 @@
+[
+  {
+    "model": "services.service",
+    "pk": 1,
+    "fields": {
+      "name": "Architectural Design",
+      "provider_name": "DesignStudio Pro",
+      "description": "Complete architectural planning and design services for residential and commercial projects",
+      "rating": "4.9",
+      "reviews": 234,
+      "price": "50000.00",
+      "unit": "per project",
+      "image": "https://images.unsplash.com/photo-1599110906632-28d25094470f",
+      "location": "Mumbai, Delhi, Bangalore",
+      "verified": true,
+      "experience": "10+ years",
+      "projects": 156,
+      "category_id": "architecture"
+    }
+  },
+  {
+    "model": "services.service",
+    "pk": 2,
+    "fields": {
+      "name": "Interior Design & Renovation",
+      "provider_name": "Modern Interiors",
+      "description": "Transform your space with contemporary interior design and complete renovation services",
+      "rating": "4.8",
+      "reviews": 189,
+      "price": "35000.00",
+      "unit": "per room",
+      "image": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3",
+      "location": "Pan India",
+      "verified": true,
+      "experience": "8+ years",
+      "projects": 234,
+      "category_id": "interior"
+    }
+  },
+  {
+    "model": "services.service",
+    "pk": 3,
+    "fields": {
+      "name": "Construction Contractors",
+      "provider_name": "BuildRight Services",
+      "description": "End-to-end construction services with experienced contractors and quality assurance",
+      "rating": "4.7",
+      "reviews": 456,
+      "price": "2500.00",
+      "unit": "per sq.ft",
+      "image": "https://images.unsplash.com/photo-1760009436767-d154e930e55c",
+      "location": "Mumbai, Pune, Nashik",
+      "verified": true,
+      "experience": "15+ years",
+      "projects": 89,
+      "category_id": "renovation"
+    }
+  }
+]

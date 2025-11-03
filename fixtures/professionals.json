@@ -1,0 +1,35 @@
+[
+  {
+    "model": "vendors.professional",
+    "pk": 1,
+    "fields": {
+      "name": "XYZ Architects",
+      "category_id": "architecture",
+      "experience_years": 10,
+      "rating": "4.8",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "model": "vendors.professional",
+    "pk": 2,
+    "fields": {
+      "name": "Interior Pro Studio",
+      "category_id": "interior",
+      "experience_years": 7,
+      "rating": "4.7",
+      "city": "Pune"
+    }
+  },
+  {
+    "model": "vendors.professional",
+    "pk": 3,
+    "fields": {
+      "name": "Quick Reno Services",
+      "category_id": "renovation",
+      "experience_years": 8,
+      "rating": "4.6",
+      "city": "Delhi"
+    }
+  }
+]
