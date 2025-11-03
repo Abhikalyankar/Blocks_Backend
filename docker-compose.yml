@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: buildbazaar
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  web:
+    build: .
+    command: bash -c "python manage.py migrate && python manage.py loaddata fixtures/categories.json fixtures/brands.json fixtures/products.json fixtures/vendors.json fixtures/professionals.json && gunicorn buildbazaar.wsgi:application --bind 0.0.0.0:8000"
+    ports: ["8000:8000"]
+    env_file: .env
+    depends_on: [db]
+volumes:
+  pgdata:
